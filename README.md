@@ -10,13 +10,33 @@ Mavketing 是给智能助手用的营销技能。它先看你做了什么，再�
 
 ## 在 Codex 里安装
 
-想在几个项目里都用，可以把下面这句发给 Codex。
+### 首选方式 · 用 npx 安装
+
+装好 [Node.js](https://nodejs.org/zh-cn/download) 和 [Git](https://git-scm.com/downloads) 后，在终端运行下面的命令。安装一次，所有项目都能在 Codex 里使用 Mavketing。
+
+```bash
+npx -y skills@latest add StarryJia/mavketing --skill mavketing -a codex -g -y
+```
+
+只想在当前项目里用，就在项目根目录运行去掉 `-g` 的命令。
+
+```bash
+npx -y skills@latest add StarryJia/mavketing --skill mavketing -a codex -y
+```
+
+**能直连 npm 软件源和 GitHub 就不需要代理。** 首次安装时，`npx` 从 npm 软件源下载 [skills 安装工具](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)，再由它从 GitHub 拉取 Mavketing。若卡在 `Cloning repository`，换 npm 镜像也解决不了 GitHub 的连接问题，可以用下方的手动安装方式。
+
+### 也可以让 Codex 安装
+
+能访问 GitHub 但没装 Node.js 时，把下面这句发给 Codex。
 
 ```text
 $skill-installer install https://github.com/StarryJia/mavketing/tree/main/skills/mavketing
 ```
 
-也可以[下载仓库](https://github.com/StarryJia/mavketing/archive/refs/heads/main.zip)，解压后复制整个 [skills/mavketing](skills/mavketing/) 文件夹。按使用范围选一个位置。
+### 手动安装或离线转移
+
+[下载仓库压缩包](https://github.com/StarryJia/mavketing/archive/refs/heads/main.zip)，解压后复制整个 [skills/mavketing](skills/mavketing/) 文件夹。如果目标电脑连不上 GitHub，可在能访问的设备上下载，再把文件夹拷过去。按使用范围选一个位置。
 
 | 使用范围 | 放好后的入口文件 |
 | --- | --- |
