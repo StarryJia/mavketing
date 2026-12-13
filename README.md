@@ -45,6 +45,17 @@ $skill-installer install https://github.com/StarryJia/mavketing/tree/main/skills
 
 如果技能列表里没看到它，重启 Codex。[查看 Codex 的技能目录说明](https://developers.openai.com/codex/skills/)
 
+## 更新和卸载 Mavketing
+
+通过 `npx skills` 安装后，按原来的安装范围选择命令。安装时带了 `-g` 就用全局命令，否则在项目根目录运行项目命令。
+
+| 操作 | 全局安装 | 仅当前项目 |
+| --- | --- | --- |
+| 更新 | `npx skills@latest update mavketing -g` | `npx skills@latest update mavketing -p` |
+| 卸载 | `npx skills@latest remove mavketing -g -a codex` | `npx skills@latest remove mavketing -a codex` |
+
+更新时无需重新安装。只想检查有没有新版本，可以运行 `npx skills@latest check`。
+
 ## 在自己的项目里试一次
 
 打开项目，直接发这句。暂时不知道该写给谁、发在哪儿，也可以开始。
