@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mavketing · 私人营销鬼才"
+  short_description: "替你写有网感的公开推广文案，让用得上这件作品的人看了想试试"
+  default_prompt: "用 $mavketing 推广这个项目，挑个合适的国内平台，给我写一篇让读者看完想亲自试试的公开介绍，按需配图。"
